@@ -4,68 +4,68 @@ export type Pathway = 'unified' | 'russian' | 'ib';
 export interface Milestone {
   id: number;
   age: string;
-  title: string;
-  subtitle: string;
+  titleKey: string;
+  subtitleKey: string;
   phase: Phase;
   pathway: Pathway;
-  description: string;
-  learningFocus: string[];
-  parentObservations: string[];
-  supportApproach: string;
+  descriptionKey: string;
+  learningFocusKeys: string[];
+  parentObservationsKeys: string[];
+  supportApproachKey: string;
   testimonial?: {
-    quote: string;
+    quoteKey: string;
     author: string;
-    role: string;
+    roleKey: string;
   };
 }
 
 export interface PhaseInfo {
   id: Phase;
-  name: string;
-  tagline: string;
-  ageRange: string;
+  nameKey: string;
+  taglineKey: string;
+  ageRangeKey: string;
   color: string;
 }
 
 export interface PathwayInfo {
   id: Pathway;
-  name: string;
-  description: string;
+  nameKey: string;
+  descriptionKey: string;
 }
 
 export const pathways: PathwayInfo[] = [
   {
     id: 'russian',
-    name: 'Russian Section',
-    description: 'Systematic knowledge building with cultural continuity',
+    nameKey: 'journey.russianPathway',
+    descriptionKey: 'journey.russianPathwayDesc',
   },
   {
     id: 'ib',
-    name: 'IB Programme',
-    description: 'Inquiry-driven learning with global perspective',
+    nameKey: 'journey.ibPathway',
+    descriptionKey: 'journey.ibPathwayDesc',
   },
 ];
 
 export const phases: PhaseInfo[] = [
   {
     id: 'early',
-    name: 'Early Years',
-    tagline: 'Finding My Voice',
-    ageRange: 'Ages 2-6',
+    nameKey: 'journey.earlyYears',
+    taglineKey: 'journey.earlyYearsTagline',
+    ageRangeKey: 'journey.ages2to6',
     color: 'journey-early',
   },
   {
     id: 'primary',
-    name: 'Primary Years',
-    tagline: 'Building My Foundation',
-    ageRange: 'Ages 6-12',
+    nameKey: 'journey.primaryYears',
+    taglineKey: 'journey.primaryYearsTagline',
+    ageRangeKey: 'journey.ages6to12',
     color: 'journey-primary',
   },
   {
     id: 'high',
-    name: 'High School Years',
-    tagline: 'Becoming Myself',
-    ageRange: 'Ages 13-18',
+    nameKey: 'journey.highSchoolYears',
+    taglineKey: 'journey.highSchoolYearsTagline',
+    ageRangeKey: 'journey.ages13to18',
     color: 'journey-high',
   },
 ];
@@ -75,99 +75,99 @@ export const unifiedMilestones: Milestone[] = [
   {
     id: 1,
     age: '2-3',
-    title: 'Feeling Safe to Explore',
-    subtitle: 'Discovering the world with trusted adults nearby',
+    titleKey: 'journey.milestones.1.title',
+    subtitleKey: 'journey.milestones.1.subtitle',
     phase: 'early',
     pathway: 'unified',
-    description: 'At this foundational stage, children develop trust and curiosity in a nurturing environment. With supportive adults nearby, they begin their first adventures in learning through guided play and sensory exploration.',
-    learningFocus: [
-      'Building secure attachments with caregivers',
-      'Sensory exploration through tactile play',
-      'Language development through songs and stories',
-      'Motor skills via structured play activities',
+    descriptionKey: 'journey.milestones.1.description',
+    learningFocusKeys: [
+      'journey.milestones.1.focus.1',
+      'journey.milestones.1.focus.2',
+      'journey.milestones.1.focus.3',
+      'journey.milestones.1.focus.4',
     ],
-    parentObservations: [
-      'Growing comfort with classroom routines',
-      'Increased willingness to separate from parents',
-      'Emerging interest in other children',
-      'First signs of independent exploration',
+    parentObservationsKeys: [
+      'journey.milestones.1.obs.1',
+      'journey.milestones.1.obs.2',
+      'journey.milestones.1.obs.3',
+      'journey.milestones.1.obs.4',
     ],
-    supportApproach: 'Our educators maintain a 1:4 ratio, ensuring every child feels seen and supported. Daily communication with parents keeps everyone aligned on progress and celebrations.',
+    supportApproachKey: 'journey.milestones.1.support',
     testimonial: {
-      quote: "Watching Maya come out of her shell in those first months was magical. She went from clinging to my leg to running to greet her teachers.",
+      quoteKey: 'journey.milestones.1.testimonial.quote',
       author: 'Sarah Chen',
-      role: 'Parent, Class of 2035',
+      roleKey: 'journey.milestones.1.testimonial.role',
     },
   },
   {
     id: 2,
     age: '3-4',
-    title: 'First Independent Choices',
-    subtitle: 'Making decisions and expressing preferences',
+    titleKey: 'journey.milestones.2.title',
+    subtitleKey: 'journey.milestones.2.subtitle',
     phase: 'early',
     pathway: 'unified',
-    description: 'Children begin exercising agency in meaningful ways—choosing activities, expressing preferences, and taking small responsibilities. This is where the seeds of self-directed learning are planted.',
-    learningFocus: [
-      'Decision-making through structured choices',
-      'Emotional vocabulary development',
-      'Creative expression through art and movement',
-      'Early conflict resolution skills',
+    descriptionKey: 'journey.milestones.2.description',
+    learningFocusKeys: [
+      'journey.milestones.2.focus.1',
+      'journey.milestones.2.focus.2',
+      'journey.milestones.2.focus.3',
+      'journey.milestones.2.focus.4',
     ],
-    parentObservations: [
-      'Strong opinions about activities and interests',
-      'Beginning to negotiate with peers',
-      'Pride in completing tasks independently',
-      'Questions becoming more frequent',
+    parentObservationsKeys: [
+      'journey.milestones.2.obs.1',
+      'journey.milestones.2.obs.2',
+      'journey.milestones.2.obs.3',
+      'journey.milestones.2.obs.4',
     ],
-    supportApproach: 'We offer structured choice within safe boundaries, allowing children to practice decision-making while educators observe and gently guide when needed.',
+    supportApproachKey: 'journey.milestones.2.support',
   },
   {
     id: 3,
     age: '4-5',
-    title: 'Building Friendships Your Way',
-    subtitle: 'Social confidence through authentic connections',
+    titleKey: 'journey.milestones.3.title',
+    subtitleKey: 'journey.milestones.3.subtitle',
     phase: 'early',
     pathway: 'unified',
-    description: 'Social development takes center stage as children form their first meaningful friendships. They learn to navigate relationships, share experiences, and develop empathy through daily interactions.',
-    learningFocus: [
-      'Collaborative play and sharing',
-      'Empathy and perspective-taking',
-      'Pre-literacy and phonemic awareness',
-      'Number sense and early mathematics',
+    descriptionKey: 'journey.milestones.3.description',
+    learningFocusKeys: [
+      'journey.milestones.3.focus.1',
+      'journey.milestones.3.focus.2',
+      'journey.milestones.3.focus.3',
+      'journey.milestones.3.focus.4',
     ],
-    parentObservations: [
-      'Specific friends becoming important',
-      'Role-playing and imaginative scenarios',
-      'Increased empathy for others\' feelings',
-      'Growing vocabulary for emotions',
+    parentObservationsKeys: [
+      'journey.milestones.3.obs.1',
+      'journey.milestones.3.obs.2',
+      'journey.milestones.3.obs.3',
+      'journey.milestones.3.obs.4',
     ],
-    supportApproach: 'Teachers facilitate friendship-building through carefully designed group activities while honoring each child\'s social style—whether they\'re natural leaders or thoughtful observers.',
+    supportApproachKey: 'journey.milestones.3.support',
   },
   {
     id: 4,
     age: '5-6',
-    title: 'Ready to Ask Big Questions',
-    subtitle: 'Social confidence and curiosity established',
+    titleKey: 'journey.milestones.4.title',
+    subtitleKey: 'journey.milestones.4.subtitle',
     phase: 'early',
     pathway: 'unified',
-    description: 'The transition year bridges early childhood and structured learning. Children develop the social confidence, attention span, and genuine curiosity that will serve them throughout their academic journey.',
-    learningFocus: [
-      'Reading readiness and emergent writing',
-      'Mathematical foundations and logical thinking',
-      'Scientific inquiry through observation',
-      'Extended project work',
+    descriptionKey: 'journey.milestones.4.description',
+    learningFocusKeys: [
+      'journey.milestones.4.focus.1',
+      'journey.milestones.4.focus.2',
+      'journey.milestones.4.focus.3',
+      'journey.milestones.4.focus.4',
     ],
-    parentObservations: [
-      'Sustained focus on preferred activities',
-      'Leadership emerging in group settings',
-      'Self-correction and persistence when challenged',
-      'Excitement about "big kid" learning',
+    parentObservationsKeys: [
+      'journey.milestones.4.obs.1',
+      'journey.milestones.4.obs.2',
+      'journey.milestones.4.obs.3',
+      'journey.milestones.4.obs.4',
     ],
-    supportApproach: 'Kindergarten teachers work closely with primary educators to ensure smooth transitions, sharing insights about each child\'s learning style and strengths.',
+    supportApproachKey: 'journey.milestones.4.support',
     testimonial: {
-      quote: "By the end of kindergarten, James was reading to his little sister. But more importantly, he loved learning for learning's sake.",
+      quoteKey: 'journey.milestones.4.testimonial.quote',
       author: 'Michael Torres',
-      role: 'Parent, Class of 2034',
+      roleKey: 'journey.milestones.4.testimonial.role',
     },
   },
 ];
@@ -177,144 +177,144 @@ export const russianMilestones: Milestone[] = [
   {
     id: 5,
     age: '6-8',
-    title: 'Mastering the Fundamentals',
-    subtitle: 'Building systematic knowledge foundations',
+    titleKey: 'journey.milestones.5.title',
+    subtitleKey: 'journey.milestones.5.subtitle',
     phase: 'primary',
     pathway: 'russian',
-    description: 'The early primary years establish rigorous academic foundations through structured, sequential learning. Children develop strong literacy in Russian and English while building mathematical fluency.',
-    learningFocus: [
-      'Dual-language literacy development',
-      'Systematic mathematics progression',
-      'Russian cultural studies and literature',
-      'Structured study habits and routines',
+    descriptionKey: 'journey.milestones.5.description',
+    learningFocusKeys: [
+      'journey.milestones.5.focus.1',
+      'journey.milestones.5.focus.2',
+      'journey.milestones.5.focus.3',
+      'journey.milestones.5.focus.4',
     ],
-    parentObservations: [
-      'Clear progression in reading and writing',
-      'Growing confidence with numbers',
-      'Pride in cultural heritage',
-      'Developing self-discipline',
+    parentObservationsKeys: [
+      'journey.milestones.5.obs.1',
+      'journey.milestones.5.obs.2',
+      'journey.milestones.5.obs.3',
+      'journey.milestones.5.obs.4',
     ],
-    supportApproach: 'Our three-tier support system ensures every child masters each concept before moving forward. Regular assessments guide personalized intervention when needed.',
+    supportApproachKey: 'journey.milestones.5.support',
   },
   {
     id: 6,
     age: '9-10',
-    title: 'Deepening Knowledge',
-    subtitle: 'Connecting ideas across disciplines',
+    titleKey: 'journey.milestones.6.title',
+    subtitleKey: 'journey.milestones.6.subtitle',
     phase: 'primary',
     pathway: 'russian',
-    description: 'Middle primary brings deeper engagement with subject matter. Students develop analytical skills while maintaining the systematic approach that builds lasting understanding.',
-    learningFocus: [
-      'Advanced Russian language and literature',
-      'Scientific method and experimentation',
-      'Historical and geographical studies',
-      'Problem-solving strategies',
+    descriptionKey: 'journey.milestones.6.description',
+    learningFocusKeys: [
+      'journey.milestones.6.focus.1',
+      'journey.milestones.6.focus.2',
+      'journey.milestones.6.focus.3',
+      'journey.milestones.6.focus.4',
     ],
-    parentObservations: [
-      'Independent homework completion',
-      'Connections between subjects emerging',
-      'Growing appreciation for Russian culture',
-      'Resilience when facing challenges',
+    parentObservationsKeys: [
+      'journey.milestones.6.obs.1',
+      'journey.milestones.6.obs.2',
+      'journey.milestones.6.obs.3',
+      'journey.milestones.6.obs.4',
     ],
-    supportApproach: 'We celebrate effort alongside achievement, helping students develop growth mindset while maintaining high academic standards.',
+    supportApproachKey: 'journey.milestones.6.support',
     testimonial: {
-      quote: "The Russian Section gave Dmitri both academic excellence and a strong connection to our heritage. He's fluent in both languages and proud of both cultures.",
+      quoteKey: 'journey.milestones.6.testimonial.quote',
       author: 'Natalia Volkov',
-      role: 'Parent, Class of 2031',
+      roleKey: 'journey.milestones.6.testimonial.role',
     },
   },
   {
     id: 7,
     age: '11-12',
-    title: 'Preparing for Advanced Study',
-    subtitle: 'Building readiness for high school rigor',
+    titleKey: 'journey.milestones.7.title',
+    subtitleKey: 'journey.milestones.7.subtitle',
     phase: 'primary',
     pathway: 'russian',
-    description: 'The transition years focus on developing the independent study skills and subject depth needed for high school success. Students take increasing ownership of their learning.',
-    learningFocus: [
-      'Advanced mathematics preparation',
-      'Extended writing and research projects',
-      'Laboratory science foundations',
-      'Time management and organization',
+    descriptionKey: 'journey.milestones.7.description',
+    learningFocusKeys: [
+      'journey.milestones.7.focus.1',
+      'journey.milestones.7.focus.2',
+      'journey.milestones.7.focus.3',
+      'journey.milestones.7.focus.4',
     ],
-    parentObservations: [
-      'Self-directed study emerging',
-      'Strong opinions about favorite subjects',
-      'Managing multiple responsibilities',
-      'Readiness for more challenge',
+    parentObservationsKeys: [
+      'journey.milestones.7.obs.1',
+      'journey.milestones.7.obs.2',
+      'journey.milestones.7.obs.3',
+      'journey.milestones.7.obs.4',
     ],
-    supportApproach: 'Sixth-grade advisors work with each student on goal-setting and self-reflection, preparing them for the greater autonomy of high school.',
+    supportApproachKey: 'journey.milestones.7.support',
   },
   {
     id: 8,
     age: '13-14',
-    title: 'Understanding Your Own Learning',
-    subtitle: 'Metacognition and study mastery',
+    titleKey: 'journey.milestones.8.title',
+    subtitleKey: 'journey.milestones.8.subtitle',
     phase: 'high',
     pathway: 'russian',
-    description: 'Early high school brings focus on how students learn best. They develop sophisticated study strategies while engaging with increasingly complex subject matter.',
-    learningFocus: [
-      'Advanced Russian literature analysis',
-      'Higher mathematics foundations',
-      'Scientific reasoning and research',
-      'Critical essay writing',
+    descriptionKey: 'journey.milestones.8.description',
+    learningFocusKeys: [
+      'journey.milestones.8.focus.1',
+      'journey.milestones.8.focus.2',
+      'journey.milestones.8.focus.3',
+      'journey.milestones.8.focus.4',
     ],
-    parentObservations: [
-      'Awareness of personal learning style',
-      'Strategic approach to challenges',
-      'Engaging with complex ideas',
-      'Beginning to plan for the future',
+    parentObservationsKeys: [
+      'journey.milestones.8.obs.1',
+      'journey.milestones.8.obs.2',
+      'journey.milestones.8.obs.3',
+      'journey.milestones.8.obs.4',
     ],
-    supportApproach: 'Every student has a dedicated advisor who meets weekly, providing both academic guidance and personal support during this transformative period.',
+    supportApproachKey: 'journey.milestones.8.support',
   },
   {
     id: 9,
     age: '15-16',
-    title: 'Contributing Beyond the Classroom',
-    subtitle: 'Service, leadership, and real-world application',
+    titleKey: 'journey.milestones.9.title',
+    subtitleKey: 'journey.milestones.9.subtitle',
     phase: 'high',
     pathway: 'russian',
-    description: 'Junior year brings opportunities to apply learning in meaningful contexts. Students engage in community service and leadership while maintaining academic excellence.',
-    learningFocus: [
-      'Russian State Examination preparation',
-      'Advanced subject specialization',
-      'Community service projects',
-      'Leadership development',
+    descriptionKey: 'journey.milestones.9.description',
+    learningFocusKeys: [
+      'journey.milestones.9.focus.1',
+      'journey.milestones.9.focus.2',
+      'journey.milestones.9.focus.3',
+      'journey.milestones.9.focus.4',
     ],
-    parentObservations: [
-      'Clear sense of academic strengths',
-      'Growing maturity and responsibility',
-      'Engagement with community',
-      'Planning for university pathways',
+    parentObservationsKeys: [
+      'journey.milestones.9.obs.1',
+      'journey.milestones.9.obs.2',
+      'journey.milestones.9.obs.3',
+      'journey.milestones.9.obs.4',
     ],
-    supportApproach: 'Our university counseling program provides personalized guidance on Russian and international university options, balancing family goals with student interests.',
+    supportApproachKey: 'journey.milestones.9.support',
     testimonial: {
-      quote: "The Russian Section prepared Sofia not just for exams, but for life. She was accepted to both Moscow State and UCL—a testament to the dual preparation.",
+      quoteKey: 'journey.milestones.9.testimonial.quote',
       author: 'Alexei Petrov',
-      role: 'Parent, Class of 2027',
+      roleKey: 'journey.milestones.9.testimonial.role',
     },
   },
   {
     id: 10,
     age: '17-18',
-    title: 'Ready for Any Future',
-    subtitle: 'Dual diploma earned, confident in self',
+    titleKey: 'journey.milestones.10.title',
+    subtitleKey: 'journey.milestones.10.subtitle',
     phase: 'high',
     pathway: 'russian',
-    description: 'Senior year is the culmination of the Oxbridge journey. Students complete their dual diploma, secure university placements, and graduate as confident, capable young adults.',
-    learningFocus: [
-      'Russian State Examinations',
-      'IB Diploma examinations',
-      'Capstone projects and presentations',
-      'University transition preparation',
+    descriptionKey: 'journey.milestones.10.description',
+    learningFocusKeys: [
+      'journey.milestones.10.focus.1',
+      'journey.milestones.10.focus.2',
+      'journey.milestones.10.focus.3',
+      'journey.milestones.10.focus.4',
     ],
-    parentObservations: [
-      'Mature handling of stress and deadlines',
-      'Clear sense of identity and values',
-      'Excitement about independence',
-      'Gratitude for their educational journey',
+    parentObservationsKeys: [
+      'journey.milestones.10.obs.1',
+      'journey.milestones.10.obs.2',
+      'journey.milestones.10.obs.3',
+      'journey.milestones.10.obs.4',
     ],
-    supportApproach: 'We prepare students for university life through practical workshops on everything from time management to mental health, ensuring they thrive beyond our walls.',
+    supportApproachKey: 'journey.milestones.10.support',
   },
 ];
 
@@ -323,148 +323,148 @@ export const ibMilestones: Milestone[] = [
   {
     id: 11,
     age: '6-8',
-    title: 'Learning How to Learn',
-    subtitle: 'Developing inquiry habits and discovering strengths',
+    titleKey: 'journey.milestones.11.title',
+    subtitleKey: 'journey.milestones.11.subtitle',
     phase: 'primary',
     pathway: 'ib',
-    description: 'The IB Primary Years Programme establishes inquiry as a way of thinking. Children learn to ask questions, explore ideas, and take action based on their discoveries.',
-    learningFocus: [
-      'Inquiry-based learning approaches',
-      'Transdisciplinary themes exploration',
-      'Learner profile development',
-      'Bilingual literacy foundations',
+    descriptionKey: 'journey.milestones.11.description',
+    learningFocusKeys: [
+      'journey.milestones.11.focus.1',
+      'journey.milestones.11.focus.2',
+      'journey.milestones.11.focus.3',
+      'journey.milestones.11.focus.4',
     ],
-    parentObservations: [
-      'Questions driving learning',
-      'Connections between home and school topics',
-      'Growing international mindedness',
-      'Enthusiasm for investigation',
+    parentObservationsKeys: [
+      'journey.milestones.11.obs.1',
+      'journey.milestones.11.obs.2',
+      'journey.milestones.11.obs.3',
+      'journey.milestones.11.obs.4',
     ],
-    supportApproach: 'Our three-tier support system begins here—universal instruction, targeted interventions, and intensive support ensure every child progresses at their optimal pace.',
+    supportApproachKey: 'journey.milestones.11.support',
   },
   {
     id: 12,
     age: '9-10',
-    title: 'Growing Through Inquiry',
-    subtitle: 'Taking on challenges and developing resilience',
+    titleKey: 'journey.milestones.12.title',
+    subtitleKey: 'journey.milestones.12.subtitle',
     phase: 'primary',
     pathway: 'ib',
-    description: 'Middle primary deepens inquiry skills. Students tackle complex questions, learn that struggle is part of growth, and develop strategies for overcoming obstacles.',
-    learningFocus: [
-      'Extended inquiry projects',
-      'Research skills development',
-      'Collaborative investigation',
-      'Reflection and self-assessment',
+    descriptionKey: 'journey.milestones.12.description',
+    learningFocusKeys: [
+      'journey.milestones.12.focus.1',
+      'journey.milestones.12.focus.2',
+      'journey.milestones.12.focus.3',
+      'journey.milestones.12.focus.4',
     ],
-    parentObservations: [
-      'Persistence with challenging problems',
-      'Taking risks in learning',
-      'Deeper, more meaningful friendships',
-      'Beginning to self-advocate',
+    parentObservationsKeys: [
+      'journey.milestones.12.obs.1',
+      'journey.milestones.12.obs.2',
+      'journey.milestones.12.obs.3',
+      'journey.milestones.12.obs.4',
     ],
-    supportApproach: 'We celebrate the inquiry process alongside discoveries, helping students develop a growth mindset. Regular reflection helps children recognize their own progress.',
+    supportApproachKey: 'journey.milestones.12.support',
     testimonial: {
-      quote: "The IB approach transformed how Emma thinks. She doesn't just learn facts—she asks why, how, and what if. That curiosity will serve her forever.",
+      quoteKey: 'journey.milestones.12.testimonial.quote',
       author: 'Dr. Rebecca Liu',
-      role: 'Parent, Class of 2032',
+      roleKey: 'journey.milestones.12.testimonial.role',
     },
   },
   {
     id: 13,
     age: '11-12',
-    title: 'Finding Interests',
-    subtitle: 'Passions emerge and self-direction increases',
+    titleKey: 'journey.milestones.13.title',
+    subtitleKey: 'journey.milestones.13.subtitle',
     phase: 'primary',
     pathway: 'ib',
-    description: 'The PYP Exhibition year brings everything together. Students identify genuine passions, design independent inquiries, and share their learning with the community.',
-    learningFocus: [
-      'PYP Exhibition project',
-      'Independent research skills',
-      'Presentation and communication',
-      'MYP transition preparation',
+    descriptionKey: 'journey.milestones.13.description',
+    learningFocusKeys: [
+      'journey.milestones.13.focus.1',
+      'journey.milestones.13.focus.2',
+      'journey.milestones.13.focus.3',
+      'journey.milestones.13.focus.4',
     ],
-    parentObservations: [
-      'Strong opinions about interests',
-      'Self-motivated investigation',
-      'Global awareness growing',
-      'Excitement about MYP',
+    parentObservationsKeys: [
+      'journey.milestones.13.obs.1',
+      'journey.milestones.13.obs.2',
+      'journey.milestones.13.obs.3',
+      'journey.milestones.13.obs.4',
     ],
-    supportApproach: 'The PYP Exhibition is student-led with teacher mentorship, developing the independence needed for the Middle Years Programme.',
+    supportApproachKey: 'journey.milestones.13.support',
   },
   {
     id: 14,
     age: '13-14',
-    title: 'Asking Big Questions',
-    subtitle: 'Identity exploration and expanding worldview',
+    titleKey: 'journey.milestones.14.title',
+    subtitleKey: 'journey.milestones.14.subtitle',
     phase: 'high',
     pathway: 'ib',
-    description: 'The MYP opens new intellectual vistas. Students engage with global issues, question assumptions, and develop the critical thinking central to IB education.',
-    learningFocus: [
-      'IB Middle Years Programme foundations',
-      'Interdisciplinary connections',
-      'Global contexts exploration',
-      'Service learning introduction',
+    descriptionKey: 'journey.milestones.14.description',
+    learningFocusKeys: [
+      'journey.milestones.14.focus.1',
+      'journey.milestones.14.focus.2',
+      'journey.milestones.14.focus.3',
+      'journey.milestones.14.focus.4',
     ],
-    parentObservations: [
-      'Engaging with current events',
-      'Questioning assumptions',
-      'Developing personal values',
-      'International perspective growing',
+    parentObservationsKeys: [
+      'journey.milestones.14.obs.1',
+      'journey.milestones.14.obs.2',
+      'journey.milestones.14.obs.3',
+      'journey.milestones.14.obs.4',
     ],
-    supportApproach: 'Every student has a dedicated advisor who meets weekly, providing both academic guidance and personal support during this transformative period.',
+    supportApproachKey: 'journey.milestones.14.support',
     testimonial: {
-      quote: "The MYP challenged Alex to think globally. He came home debating ethics and philosophy—it was exhausting and wonderful. He was learning to think.",
+      quoteKey: 'journey.milestones.14.testimonial.quote',
       author: 'Jennifer & Mark Williams',
-      role: 'Parents, Class of 2028',
+      roleKey: 'journey.milestones.14.testimonial.role',
     },
   },
   {
     id: 15,
     age: '15-16',
-    title: 'Discovering Purpose',
-    subtitle: 'Passions crystallize and meaningful projects emerge',
+    titleKey: 'journey.milestones.15.title',
+    subtitleKey: 'journey.milestones.15.subtitle',
     phase: 'high',
     pathway: 'ib',
-    description: 'The Personal Project and transition to Diploma Programme bring focus and purpose. Students identify their Plan A, B, and C while developing skills universities value most.',
-    learningFocus: [
-      'MYP Personal Project',
-      'DP course selection and preparation',
-      'Extended Essay planning',
-      'CAS project development',
+    descriptionKey: 'journey.milestones.15.description',
+    learningFocusKeys: [
+      'journey.milestones.15.focus.1',
+      'journey.milestones.15.focus.2',
+      'journey.milestones.15.focus.3',
+      'journey.milestones.15.focus.4',
     ],
-    parentObservations: [
-      'Clear articulation of future goals',
-      'Self-directed passion projects',
-      'Sophisticated time management',
-      'Comfort with complexity',
+    parentObservationsKeys: [
+      'journey.milestones.15.obs.1',
+      'journey.milestones.15.obs.2',
+      'journey.milestones.15.obs.3',
+      'journey.milestones.15.obs.4',
     ],
-    supportApproach: 'Our university counseling program begins in earnest, with personalized guidance on course selection, standardized testing, and application strategy.',
+    supportApproachKey: 'journey.milestones.15.support',
   },
   {
     id: 16,
     age: '17-18',
-    title: 'Ready for Anything',
-    subtitle: 'Dual diploma earned, confident in self',
+    titleKey: 'journey.milestones.16.title',
+    subtitleKey: 'journey.milestones.16.subtitle',
     phase: 'high',
     pathway: 'ib',
-    description: 'The IB Diploma year is the culmination of the inquiry journey. Students complete their dual diploma, secure university placements, and graduate as globally-minded young adults.',
-    learningFocus: [
-      'IB Diploma examinations',
-      'Extended Essay completion',
-      'Theory of Knowledge synthesis',
-      'CAS portfolio reflection',
+    descriptionKey: 'journey.milestones.16.description',
+    learningFocusKeys: [
+      'journey.milestones.16.focus.1',
+      'journey.milestones.16.focus.2',
+      'journey.milestones.16.focus.3',
+      'journey.milestones.16.focus.4',
     ],
-    parentObservations: [
-      'Mature handling of complexity',
-      'Clear sense of identity and values',
-      'International perspective',
-      'Ready for global opportunities',
+    parentObservationsKeys: [
+      'journey.milestones.16.obs.1',
+      'journey.milestones.16.obs.2',
+      'journey.milestones.16.obs.3',
+      'journey.milestones.16.obs.4',
     ],
-    supportApproach: 'We prepare students for university life worldwide through practical workshops and personalized counseling, ensuring they thrive anywhere their path takes them.',
+    supportApproachKey: 'journey.milestones.16.support',
     testimonial: {
-      quote: "At graduation, I didn't just see my daughter receive a diploma. I saw a confident, curious, compassionate global citizen. That's the IB difference.",
+      quoteKey: 'journey.milestones.16.testimonial.quote',
       author: 'Dr. Patricia Okonkwo',
-      role: 'Parent, Class of 2024',
+      roleKey: 'journey.milestones.16.testimonial.role',
     },
   },
 ];

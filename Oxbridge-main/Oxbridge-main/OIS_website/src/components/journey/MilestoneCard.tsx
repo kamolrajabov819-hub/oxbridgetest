@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { cn } from '@/lib/utils';
 import type { Milestone, Phase } from '@/data/journeyData';
 import { ChevronDown, Check, Quote, BookOpen, Eye, Heart } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 interface MilestoneCardProps {
   milestone: Milestone;
@@ -41,18 +42,13 @@ const phaseStyles: Record<Phase, {
   },
 };
 
-const phaseNames: Record<Phase, string> = {
-  early: 'Early Years',
-  primary: 'Primary Years',
-  high: 'High School',
-};
-
 export const MilestoneCard = ({ 
   milestone, 
   index, 
   isLast,
   isBranchingPoint 
 }: MilestoneCardProps) => {
+  const { t } = useTranslation();
   const [isExpanded, setIsExpanded] = useState(false);
   const styles = phaseStyles[milestone.phase];
 
@@ -137,20 +133,20 @@ export const MilestoneCard = ({
                   'inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold',
                   styles.badge
                 )}>
-                  Age {milestone.age}
+                  {t('ageGroups.ages')} {milestone.age}
                 </span>
                 {milestone.pathway !== 'unified' && (
                   <span className="text-xs text-muted-foreground">
-                    {milestone.pathway === 'russian' ? 'Russian Section' : 'IB Programme'}
+                    {milestone.pathway === 'russian' ? t('nav.russianSection') : t('nav.ibProgramme')}
                   </span>
                 )}
               </div>
               
               <h3 className="font-serif text-lg md:text-xl font-semibold text-foreground">
-                {milestone.title}
+                {t(milestone.titleKey)}
               </h3>
               <p className={cn('text-sm font-medium', styles.accent)}>
-                {milestone.subtitle}
+                {t(milestone.subtitleKey)}
               </p>
             </div>
             
@@ -166,7 +162,7 @@ export const MilestoneCard = ({
           {/* Collapsed preview */}
           {!isExpanded && (
             <p className="text-sm text-muted-foreground line-clamp-2">
-              {milestone.description}
+              {t(milestone.descriptionKey)}
             </p>
           )}
 
@@ -181,7 +177,7 @@ export const MilestoneCard = ({
                 className="overflow-hidden"
               >
                 <p className="text-sm text-muted-foreground mb-4">
-                  {milestone.description}
+                  {t(milestone.descriptionKey)}
                 </p>
 
                 <div className="grid gap-4">
@@ -189,13 +185,13 @@ export const MilestoneCard = ({
                   <div className={cn('rounded-lg p-4', styles.light)}>
                     <div className="flex items-center gap-2 mb-3">
                       <BookOpen className={cn('w-4 h-4', styles.accent)} />
-                      <h4 className="font-semibold text-sm text-foreground">Learning Focus</h4>
+                      <h4 className="font-semibold text-sm text-foreground">{t('journey.learningFocus')}</h4>
                     </div>
                     <ul className="space-y-2">
-                      {milestone.learningFocus.map((item, i) => (
+                      {milestone.learningFocusKeys.map((key, i) => (
                         <li key={i} className="flex items-start gap-2 text-xs text-foreground/80">
                           <Check className={cn('w-3 h-3 mt-0.5 shrink-0', styles.accent)} />
-                          <span>{item}</span>
+                          <span>{t(key)}</span>
                         </li>
                       ))}
                     </ul>
@@ -205,13 +201,13 @@ export const MilestoneCard = ({
                   <div className="rounded-lg p-4 bg-secondary-500">
                     <div className="flex items-center gap-2 mb-3">
                       <Eye className="w-4 h-4 text-white/80" />
-                      <h4 className="font-semibold text-sm text-white">What Parents Observe</h4>
+                      <h4 className="font-semibold text-sm text-white">{t('journey.parentObservations')}</h4>
                     </div>
                     <ul className="space-y-2">
-                      {milestone.parentObservations.map((item, i) => (
+                      {milestone.parentObservationsKeys.map((key, i) => (
                         <li key={i} className="flex items-start gap-2 text-xs text-white/90">
                           <div className="w-1 h-1 rounded-full bg-white/60 mt-1.5 shrink-0" />
-                          <span>{item}</span>
+                          <span>{t(key)}</span>
                         </li>
                       ))}
                     </ul>
@@ -221,9 +217,9 @@ export const MilestoneCard = ({
                   <div className="flex items-start gap-2 p-3 rounded-lg border border-border bg-background">
                     <Heart className={cn('w-4 h-4 mt-0.5 shrink-0', styles.accent)} />
                     <div>
-                      <h4 className="font-semibold text-xs text-foreground mb-1">Our Support</h4>
+                      <h4 className="font-semibold text-xs text-foreground mb-1">{t('journey.ourSupport')}</h4>
                       <p className="text-xs text-muted-foreground">
-                        {milestone.supportApproach}
+                        {t(milestone.supportApproachKey)}
                       </p>
                     </div>
                   </div>
@@ -234,14 +230,14 @@ export const MilestoneCard = ({
                       <Quote className={cn('absolute top-2 left-2 w-6 h-6 opacity-20', styles.accent)} />
                       <blockquote className="pl-4">
                         <p className="text-xs text-foreground italic mb-2">
-                          "{milestone.testimonial.quote}"
+                          "{t(milestone.testimonial.quoteKey)}"
                         </p>
                         <footer>
                           <span className="font-semibold text-xs text-foreground">
                             {milestone.testimonial.author}
                           </span>
                           <span className="text-xs text-muted-foreground block">
-                            {milestone.testimonial.role}
+                            {t(milestone.testimonial.roleKey)}
                           </span>
                         </footer>
                       </blockquote>
@@ -261,7 +257,7 @@ export const MilestoneCard = ({
             className="mt-3 p-3 rounded-lg bg-accent/10 border border-accent/20"
           >
             <p className="text-xs text-accent font-medium text-center">
-              ↓ Pathways diverge — choose Russian Section or IB Programme ↓
+              ↓ {t('journey.pathwaysDiverge')} ↓
             </p>
           </motion.div>
         )}
@@ -269,3 +265,4 @@ export const MilestoneCard = ({
     </motion.div>
   );
 };
+

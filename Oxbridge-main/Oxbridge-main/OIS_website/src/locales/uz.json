@@ -69,7 +69,336 @@
     "highSchoolYears": "O'rta maktab",
     "ages2to6": "2-6 yosh",
     "ages6to12": "6-12 yosh",
-    "ages13to18": "13-18 yosh"
+    "ages13to18": "13-18 yosh",
+    "earlyYearsTagline": "O'z ovozimni topaman",
+    "primaryYearsTagline": "Poydevorimni quraman",
+    "highSchoolYearsTagline": "O'zimni topaman",
+    "russianPathway": "Rus bo'limi",
+    "russianPathwayDesc": "Madaniy davomiylik bilan tizimli bilim olish",
+    "ibPathway": "IB dasturi",
+    "ibPathwayDesc": "Global istiqbol bilan tadqiqotga asoslangan o'qish",
+    "learningFocus": "O'quv yo'nalishi",
+    "parentObservations": "Ota-onalar nimalarni kuzatadi",
+    "ourSupport": "Bizning ko'mak",
+    "pathwaysDiverge": "Yo'nalishlar ajraladi — Rus bo'limi yoki IB dasturini tanlang",
+    "milestones": {
+      "1": {
+        "title": "Xavfsiz kashfiyot",
+        "subtitle": "Ishonchli kattalar bilan dunyoni anglash",
+        "description": "Ushbu asosiy bosqichda bolalar g'amxo'r muhitda ishonch va qiziqishni rivojlantiradilar. Qo'llab-quvvatlovchi kattalar bilan birga ular o'yin va sensorli tadqiqotlar orqali o'rganishdagi ilk sarguzashtlarini boshlaydilar.",
+        "focus": {
+          "1": "Tarbiyachilar bilan mustahkam bog'liqlik qurish",
+          "2": "Taktil o'yinlar orqali sensorli tadqiqot",
+          "3": "Qo'shiqlar va hikoyalar orqali tilni rivojlantirish",
+          "4": "Strukturalangan o'yin mashg'ulotlari orqali motorika"
+        },
+        "obs": {
+          "1": "Sinf tartibiga moslashish",
+          "2": "Ota-onadan ajralishga tayyorlikning ortishi",
+          "3": "Boshqa bolalarga qiziqishning paydo bo'lishi",
+          "4": "Mustaqil tadqiqotning ilk belgilari"
+        },
+        "support": "Bizning pedagoglarimiz 1:4 nisbatni saqlab qolishadi, bu har bir bolaning e'tibordan chetda qolmasligini ta'minlaydi. Ota-onalar bilan kundalik muloqot hammani erishilgan natijalardan xabardor qiladi.",
+        "testimonial": {
+          "quote": "Mayaning dastlabki oylarda o'zini topishini kuzatish sehrli edi. U oyog'imga yopishib olishdan o'qituvchilarini kutib olish uchun yugurishga o'tdi.",
+          "role": "Ota-ona, 2035-yil bitiruvchisi"
+        }
+      },
+      "2": {
+        "title": "Ilk mustaqil tanlovlar",
+        "subtitle": "Qaror qabul qilish va xohishlarni bildirish",
+        "description": "Bolalar mazmunli usullar bilan mustaqillikni mashq qila boshlaydilar — mashg'ulotlarni tanlash, xohishlarni bildirish va kichik mas'uliyatlarni zimmasiga olish. Aynan shu yerda mustaqil o'rganish urug'lari ekiladi.",
+        "focus": {
+          "1": "Strukturalangan tanlovlar orqali qaror qabul qilish",
+          "2": "Emotsional lug'atni rivojlantirish",
+          "3": "San'at va harakat orqali ijodiy ifoda",
+          "4": "Nizolarni hal qilishning ilk ko'nikmalari"
+        },
+        "obs": {
+          "1": "Mashg'ulotlar va qiziqishlar haqida qat'iy fikr",
+          "2": "Tengdoshlar bilan kelishishni boshlash",
+          "3": "Vazifalarni mustaqil bajarishdan faxrlanish",
+          "4": "Savollarning tez-tez berilishi"
+        },
+        "support": "Biz xavfsiz chegaralar doirasida strukturalangan tanlovlarni taklif qilamiz, bu bolalarga qaror qabul qilishni mashq qilish imkonini beradi."
+      },
+      "3": {
+        "title": "Do'stlikni o'z uslubingizda quring",
+        "subtitle": "Haqiqiy aloqalar orqali ijtimoiy ishonch",
+        "description": "Bolalar o'zlarining ilk mazmunli do'stliklarini o'rnatishganda, ijtimoiy rivojlanish birinchi o'ringa chiqadi. Ular munosabatlarni boshqarishni, tajriba almashishni va kundalik muloqot orqali hamdardlikni rivojlantirishni o'rganadilar.",
+        "focus": {
+          "1": "Hamkorlikdagi o'yin va bo'lishish",
+          "2": "Hamdardlik va boshqalarning nuqtai nazarini tushunish",
+          "3": "O'qishga tayyorgarlik va fonematik tushuncha",
+          "4": "Sonlar tushunchasi va boshlang'ich matematika"
+        },
+        "obs": {
+          "1": "Muayyan do'stlarning muhim bo'lib qolishi",
+          "2": "Rollarga asoslangan o'yinlar va tasavvur ssenariylari",
+          "3": "Boshqalarning his-tuyg'ulariga nisbatan hamdardlikning ortishi",
+          "4": "Hissiyotlarni ifodalash uchun lug'at boyligining o'sishi"
+        },
+        "support": "O'qituvchilar har bir bolaning ijtimoiy uslubini — xoh ular yetakchi, xoh kuzatuvchi bo'lsin — hurmat qilgan holda, guruh mashg'ulotlari orqali do'stlikni mustahkamlashga yordam beradi."
+      },
+      "4": {
+        "title": "Katta savollar berishga tayyor",
+        "subtitle": "Ijtimoiy ishonch va qiziqish shakllangan",
+        "description": "O'tish yili erta bolalik va strukturalangan o'qishni bog'laydi. Bolalar ijtimoiy ishonch, diqqatni jamlash va haqiqiy qiziqishni rivojlantiradilar, bu ularga butun o'quv sayohati davomida yordam beradi.",
+        "focus": {
+          "1": "O'qishga tayyorlik va yozishni boshlash",
+          "2": "Matematik asoslar va mantiqiy fikrlash",
+          "3": "Kuzatish orqali ilmiy izlanish",
+          "4": "Kengaytirilgan loyiha ishlari"
+        },
+        "obs": {
+          "1": "Ma'qul ko'rilgan mashg'ulotlarga doimiy e'tibor",
+          "2": "Guruhda yetakchilik qobiliyatining namoyon bo'lishi",
+          "3": "Qiyinchiliklarda o'zini tuzatish va qat'iyatlilik",
+          "4": "Kattalardek o'qishga bo'lgan qiziqish"
+        },
+        "support": "Bog'cha o'qituvchilari har bir bolaning o'qish uslubi va kuchli tomonlari haqida ma'lumot almashish orqali boshlang'ich maktabga oson o'tishni ta'minlaydi.",
+        "testimonial": {
+          "quote": "Bog'cha oxirida Jeyms singlisiga kitob o'qib berardi. Eng muhimi, u o'rganishni o'zi uchun yaxshi ko'rib qoldi.",
+          "role": "Ota-ona, 2034-yil bitiruvchisi"
+        }
+      },
+      "5": {
+        "title": "Asoslarni o'zlashtirish",
+        "subtitle": "Tizimli bilim poydevorini qurish",
+        "description": "Boshlang'ich maktabning ilk yillari tizimli va ketma-ket o'qitish orqali mustahkam akademik asoslarni o'rnatadi. Bolalar rus va ingliz tillarida savodxonlikni rivojlantiradilar va matematik mahoratni oshiradilar.",
+        "focus": {
+          "1": "Ikki tilli savodxonlikni rivojlantirish",
+          "2": "Tizimli matematika rivoji",
+          "3": "Rus madaniyati va adabiyoti",
+          "4": "Strukturalangan o'qish odatlari va tartibi"
+        },
+        "obs": {
+          "1": "O'qish va yozishda aniq rivojlanish",
+          "2": "Sonlar bilan ishlashda ishonchning ortishi",
+          "3": "Madaniy merosdan faxrlanish",
+          "4": "O'z-o'zini tartibga solishning rivojlanishi"
+        },
+        "support": "Bizning uch bosqichli qo'llab-quvvatlash tizimimiz har bir bola keyingi bosqichga o'tishdan oldin har bir tushunchani o'zlashtirishini ta'minlaydi."
+      },
+      "6": {
+        "title": "Bilimlarni chuqurlashtirish",
+        "subtitle": "Fanlararo g'oyalarni bog'lash",
+        "description": "O'rta boshlang'ich sinflar mavzularni yanada chuqur o'rganishni boshlaydi. Talabalar tizimli yondashuvni saqlagan holda tahliliy ko'nikmalarni rivojlantiradilar.",
+        "focus": {
+          "1": "Murakkab rus tili va adabiyoti",
+          "2": "Ilmiy metod va tajribalar",
+          "3": "Tarixiy va geografik tadqiqotlar",
+          "4": "Muammolarni hal qilish strategiyalari"
+        },
+        "obs": {
+          "1": "Uy vazifalarini mustaqil bajarish",
+          "2": "Fanlar o'rtasidagi bog'liqliklarni ko'rish",
+          "3": "Rus madaniyatini yanada qadrlash",
+          "4": "Qiyinchiliklar oldida chidamlilik"
+        },
+        "support": "Biz yutuqlar bilan birga qilingan harakatlarni ham nishonlaymiz, bu talabalarga yuqori akademik standartlarni saqlab, o'sish tafakkurini rivojlantirishga yordam beradi.",
+        "testimonial": {
+          "quote": "Rus bo'limi Dmitriyga ham akademik mukammallik, ham merosimiz bilan mustahkam aloqani berdi. U ikkala tilda ham erkin gaplashadi.",
+          "role": "Ota-ona, 2031-yil bitiruvchisi"
+        }
+      },
+      "7": {
+        "title": "Yuqori darajadagi o'qishga tayyorgarlik",
+        "subtitle": "O'rta maktab murakkabligiga tayyorlikni qurish",
+        "description": "O'tish yillari yuqori maktab muvaffaqiyati uchun zarur bo'lgan mustaqil o'qish ko'nikmalari va mavzularni chuqur o'rganishga qaratilgan. Talabalar o'z o'qishlari uchun mas'uliyatni o'z zimmasiga oladilar.",
+        "focus": {
+          "1": "Murakkab matematikaga tayyorgarlik",
+          "2": "Kengaytirilgan yozma va tadqiqot loyihalari",
+          "3": "Laboratoriya fanlari asoslari",
+          "4": "Vaqtni boshqarish va tashkilotchilik"
+        },
+        "obs": {
+          "1": "Mustaqil o'rganishning paydo bo'lishi",
+          "2": "Sevimli fanlar haqida qat'iy fikr",
+          "3": "Bir nechta vazifalarni boshqarish",
+          "4": "Qiyinroq vazifalarga tayyorlik"
+        },
+        "support": "Oltinchi sinf maslahatchilari har bir talaba bilan maqsadlar qo'yish va o'z-o'zini tahlil qilish ustida ishlaydilar."
+      },
+      "8": {
+        "title": "O'z o'rganish jarayonini tushunish",
+        "subtitle": "Metakognitsiya va o'qish mahorati",
+        "description": "Yuqori maktabning boshlanishi talabalar qanday qilib yaxshiroq o'rganishiga e'tibor qaratadi. Ular tobora murakkablashib borayotgan mavzular bilan ishlashda murakkab o'qish strategiyalarini ishlab chiqadilar.",
+        "focus": {
+          "1": "Klassik adabiyot tahlili",
+          "2": "Oliy matematika asoslari",
+          "3": "Ilmiy fikrlash va tadqiqot",
+          "4": "Tanqidiy insholar yozish"
+        },
+        "obs": {
+          "1": "Shaxsiy o'qish uslubini anglash",
+          "2": "Qiyinchiliklarga strategik yondashuv",
+          "3": "Murakkab g'oyalar bilan ishlash",
+          "4": "Kelajakni rejalashtirishni boshlash"
+        },
+        "support": "Har bir talabaning shaxsiy maslahatchisi bo'lib, u har hafta akademik va shaxsiy qo'llab-quvvatlash uchun uchrashuvlar o'tkazadi."
+      },
+      "9": {
+        "title": "Sinfdan tashqaridagi hissa",
+        "subtitle": "Xizmat, yetakchilik va hayotiy tatbiq",
+        "description": "Bitiruvdan oldingi yil bilimlarni mazmunli kontekstda qo'llash imkoniyatlarini beradi. Talabalar akademik mukammallikni saqlagan holda ijtimoiy xizmat va yetakchilik bilan shug'ullanadilar.",
+        "focus": {
+          "1": "Davlat imtihonlariga tayyorgarlik",
+          "2": "Fanlar bo'yicha chuqur ixtisoslashuv",
+          "3": "Ijtimoiy xizmat loyihalari",
+          "4": "Yetakchilikni rivojlantirish"
+        },
+        "obs": {
+          "1": "Akademik kuchli tomonlarni aniq anglash",
+          "2": "Zukkolik va mas'uliyatning ortishi",
+          "3": "Jamiyat bilan muloqot",
+          "4": "Universitet yo'nalishlarini rejalashtirish"
+        },
+        "support": "Bizning universitetga yo'naltirish dasturimiz oilaviy maqsadlar va talaba qiziqishlarini muvofiqlashtirgan holda individual maslahatlar beradi.",
+        "testimonial": {
+          "quote": "Rus bo'limi Sofiyani nafaqat imtihonlarga, balki hayotga ham tayyorladi. U ham MDU, ham UCLga qabul qilindi.",
+          "role": "Ota-ona, 2027-yil bitiruvchisi"
+        }
+      },
+      "10": {
+        "title": "Har qanday kelajakka tayyormiz",
+        "subtitle": "Ikki tomonlama diplom, o'ziga ishonch",
+        "description": "Bitiruv yili Oxbridge sayohatining cho'qqisidir. Talabalar ikki tomonlama diplomni yakunlaydilar, universitetlardan joy oladilar va ishonchli, qobiliyatli yoshlar bo'lib yetishadilar.",
+        "focus": {
+          "1": "Davlat imtihonlari",
+          "2": "IB diplom imtihonlari",
+          "3": "Bitiruv loyihalari va prezentatsiyalar",
+          "4": "Universitet hayotiga tayyorgarlik"
+        },
+        "obs": {
+          "1": "Stress va muddatlarga zukkolik bilan yondashuv",
+          "2": "O'zligi va qadriyatlarini aniq anglash",
+          "3": "Mustaqillikka intilish",
+          "4": "Ta'lim yo'li uchun minnatdorchilik"
+        },
+        "support": "Biz talabalarni universitet hayotiga tayyorlash uchun vaqtni boshqarishdan tortib ruhiy salomatlikkacha bo'lgan amaliy seminarlar o'tkazamiz."
+      },
+      "11": {
+        "title": "O'rganishni o'rganish",
+        "subtitle": "Tadqiqot odatlarini rivojlantirish va kuchli tomonlarni aniqlash",
+        "description": "IB Boshlang'ich yillar dasturi (PYP) tadqiqotni fikrlash usuli sifatida o'rnatadi. Bolalar savol berishni, g'oyalarni o'rganishni va kashfiyotlari asosida harakat qilishni o'rganadilar.",
+        "focus": {
+          "1": "Tadqiqotga asoslangan o'qish usullari",
+          "2": "Fanlararo mavzularni o'rganish",
+          "3": "O'quvchi profilini rivojlantirish",
+          "4": "Ikki tilli savodxonlik asoslari"
+        },
+        "obs": {
+          "1": "O'rganishga undaydigan savollar",
+          "2": "Uy va maktab mavzulari o'rtasidagi bog'liqlik",
+          "3": "Xalqaro dunyoqarashning o'sishi",
+          "4": "Izlanishga bo'lgan ishtiyoq"
+        },
+        "support": "Bizning uch bosqichli qo'llab-quvvatlash tizimimiz shu yerdan boshlanadi — har bir bola o'zining optimal sur'atida rivojlanishini ta'minlaymiz."
+      },
+      "12": {
+        "title": "Tadqiqot orqali o'sish",
+        "subtitle": "Qiyinchiliklarni qabul qilish va chidamlilik",
+        "description": "O'rta boshlang'ich sinflar tadqiqot ko'nikmalarini chuqurlashtiradi. Talabalar murakkab savollar ustida ishlaydilar va to'siqlarni yengish strategiyalarini ishlab chiqadilar.",
+        "focus": {
+          "1": "Kengaytirilgan tadqiqot loyihalari",
+          "2": "Tadqiqot ko'nikmalarini rivojlantirish",
+          "3": "Hamkorlikdagi izlanish",
+          "4": "Refleksiya va o'zini baholash"
+        },
+        "obs": {
+          "1": "Murakkab muammolarda qat'iyatlilik",
+          "2": "O'rganishda tavakkal qilish",
+          "3": "Chuqurroq, mazmunli do'stliklar",
+          "4": "O'z fikrini himoya qilishni boshlash"
+        },
+        "support": "Muntazam refleksiya bolalarga o'z rivojlanishini anglashga yordam beradi.",
+        "testimonial": {
+          "quote": "IB yondashuvi Emmaning fikrlashini o'zgartirdi. U shunchaki faktlarni o'rganmaydi — u nima uchun, qanday va agar shunday bo'lsa deb so'raydi.",
+          "role": "Ota-ona, 2032-yil bitiruvchisi"
+        }
+      },
+      "13": {
+        "title": "Qiziqishlarni topish",
+        "subtitle": "Ishtiyoqlar paydo bo'lishi va mustaqillik",
+        "description": "PYP ko'rgazmasi yili hamma narsani birlashtiradi. Talabalar haqiqiy ishtiyoqlarini aniqlaydilar, mustaqil tadqiqotlar o'tkazadilar va o'z bilimlarini jamiyat bilan baham ko'radilar.",
+        "focus": {
+          "1": "PYP ko'rgazmasi loyihasi",
+          "2": "Mustaqil tadqiqot ko'nikmalari",
+          "3": "Prezentatsiya va muloqot",
+          "4": "MYPga o'tishga tayyorgarlik"
+        },
+        "obs": {
+          "1": "Qiziqishlar haqida qat'iy fikr",
+          "2": "O'z-o'zini motivatsiya qiluvchi izlanish",
+          "3": "Global xabardorlikning o'sishi",
+          "4": "MYP haqidagi hayajon"
+        },
+        "support": "PYP ko'rgazmasi o'qituvchilar rahbarligida talabalar tomonidan boshqariladi."
+      },
+      "14": {
+        "title": "Katta savollar berish",
+        "subtitle": "O'zlikni anglash va dunyoqarashni kengaytirish",
+        "description": "MYP dasturi yangi intellektual ufqlarni ochadi. Talabalar global muammolar bilan shug'ullanadilar, taxminlarga shubha bilan qaraydilar va tanqidiy fikrlashni rivojlantiradilar.",
+        "focus": {
+          "1": "IB O'rta yillar dasturi asoslari",
+          "2": "Fanlararo bog'liqliklar",
+          "3": "Global kontekstlarni o'rganish",
+          "4": "Xizmat orqali o'rganishga kirish"
+        },
+        "obs": {
+          "1": "Joriy voqealarga qiziqish",
+          "2": "Taxminlarni savol ostiga olish",
+          "3": "Shaxsiy qadriyatlarni rivojlantirish",
+          "4": "Xalqaro nuqtai nazarning o'sishi"
+        },
+        "support": "Har bir talabaning shaxsiy maslahatchisi bo'lib, u har hafta akademik va shaxsiy qo'llab-quvvatlash uchun uchrashuvlar o'tkazadi.",
+        "testimonial": {
+          "quote": "MYP Aleksni global fikrlashga undadi. U uyga kelib etika va falsafa haqida bahslashardi — bu ajoyib edi.",
+          "role": "Ota-onalar, 2028-yil bitiruvchisi"
+        }
+      },
+      "15": {
+        "title": "Maqsadni anglash",
+        "subtitle": "Ishtiyoqlar shakllanishi va mazmunli loyihalar",
+        "description": "Shaxsiy loyiha va Diplom dasturiga (DP) o'tish e'tibor va maqsadni olib keladi. Talabalar o'zlarining A, B va C rejalarini belgilaydilar.",
+        "focus": {
+          "1": "MYP shaxsiy loyihasi",
+          "2": "DP kurslarini tanlash va tayyorgarlik",
+          "3": "Kengaytirilgan insho rejalashtirish",
+          "4": "CAS loyihasini ishlab chiqish"
+        },
+        "obs": {
+          "1": "Kelajakdagi maqsadlarni aniq ifodalash",
+          "2": "Mustaqil qiziqish loyihalari",
+          "3": "Murakkab vaqt boshqaruvi",
+          "4": "Murakkabliklar bilan ishlashda qulaylik"
+        },
+        "support": "Bizning universitetga yo'naltirish dasturimiz kurs tanlash va ariza topshirish strategiyasi bo'yicha individual maslahatlar beradi."
+      },
+      "16": {
+        "title": "Har qanday narsaga tayyor",
+        "subtitle": "Ikki tomonlama diplom, o'ziga ishonch",
+        "description": "IB Diplom yili tadqiqot sayohatining cho'qqisidir. Talabalar ikki tomonlama diplomni yakunlaydilar, universitetlardan joy oladilar va dunyo fuqarolari bo'lib yetishadilar.",
+        "focus": {
+          "1": "IB diplom imtihonlari",
+          "2": "Kengaytirilgan inshoni yakunlash",
+          "3": "Bilim nazariyasi (TOK) sintezi",
+          "4": "CAS portfoliosi refleksiyasi"
+        },
+        "obs": {
+          "1": "Murakkabliklarga zukkolik bilan yondashuv",
+          "2": "O'zligi va qadriyatlarini aniq anglash",
+          "3": "Xalqaro nuqtai nazar",
+          "4": "Global imkoniyatlarga tayyorlik"
+        },
+        "support": "Biz talabalarni dunyo bo'ylab universitet hayotiga tayyorlash uchun amaliy seminarlar va individual maslahatlar o'tkazamiz.",
+        "testimonial": {
+          "quote": "Bitiruvda men qizimning shunchaki diplom olganini ko'rmadim. Men ishonchli, qiziquvchan va hamdard dunyo fuqarosini ko'rdim.",
+          "role": "Ota-ona, 2024-yil bitiruvchisi"
+        }
+      }
+    }
   },
   "growthJourney": {
     "title": "O'sish yo'li",

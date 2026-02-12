@@ -69,7 +69,336 @@
     "highSchoolYears": "High School Years",
     "ages2to6": "Ages 2-6",
     "ages6to12": "Ages 6-12",
-    "ages13to18": "Ages 13-18"
+    "ages13to18": "Ages 13-18",
+    "earlyYearsTagline": "Finding My Voice",
+    "primaryYearsTagline": "Building My Foundation",
+    "highSchoolYearsTagline": "Becoming Myself",
+    "russianPathway": "Russian Section",
+    "russianPathwayDesc": "Systematic knowledge building with cultural continuity",
+    "ibPathway": "IB Programme",
+    "ibPathwayDesc": "Inquiry-driven learning with global perspective",
+    "learningFocus": "Learning Focus",
+    "parentObservations": "What Parents Observe",
+    "ourSupport": "Our Support",
+    "pathwaysDiverge": "Pathways diverge — choose Russian Section or IB Programme",
+    "milestones": {
+      "1": {
+        "title": "Feeling Safe to Explore",
+        "subtitle": "Discovering the world with trusted adults nearby",
+        "description": "At this foundational stage, children develop trust and curiosity in a nurturing environment. With supportive adults nearby, they begin their first adventures in learning through guided play and sensory exploration.",
+        "focus": {
+          "1": "Building secure attachments with caregivers",
+          "2": "Sensory exploration through tactile play",
+          "3": "Language development through songs and stories",
+          "4": "Motor skills via structured play activities"
+        },
+        "obs": {
+          "1": "Growing comfort with classroom routines",
+          "2": "Increased willingness to separate from parents",
+          "3": "Emerging interest in other children",
+          "4": "First signs of independent exploration"
+        },
+        "support": "Our educators maintain a 1:4 ratio, ensuring every child feels seen and supported. Daily communication with parents keeps everyone aligned on progress and celebrations.",
+        "testimonial": {
+          "quote": "Watching Maya come out of her shell in those first months was magical. She went from clinging to my leg to running to greet her teachers.",
+          "role": "Parent, Class of 2035"
+        }
+      },
+      "2": {
+        "title": "First Independent Choices",
+        "subtitle": "Making decisions and expressing preferences",
+        "description": "Children begin exercising agency in meaningful ways—choosing activities, expressing preferences, and taking small responsibilities. This is where the seeds of self-directed learning are planted.",
+        "focus": {
+          "1": "Decision-making through structured choices",
+          "2": "Emotional vocabulary development",
+          "3": "Creative expression through art and movement",
+          "4": "Early conflict resolution skills"
+        },
+        "obs": {
+          "1": "Strong opinions about activities and interests",
+          "2": "Beginning to negotiate with peers",
+          "3": "Pride in completing tasks independently",
+          "4": "Questions becoming more frequent"
+        },
+        "support": "We offer structured choice within safe boundaries, allowing children to practice decision-making while educators observe and gently guide when needed."
+      },
+      "3": {
+        "title": "Building Friendships Your Way",
+        "subtitle": "Social confidence through authentic connections",
+        "description": "Social development takes center stage as children form their first meaningful friendships. They learn to navigate relationships, share experiences, and develop empathy through daily interactions.",
+        "focus": {
+          "1": "Collaborative play and sharing",
+          "2": "Empathy and perspective-taking",
+          "3": "Pre-literacy and phonemic awareness",
+          "4": "Number sense and early mathematics"
+        },
+        "obs": {
+          "1": "Specific friends becoming important",
+          "2": "Role-playing and imaginative scenarios",
+          "3": "Increased empathy for others' feelings",
+          "4": "Growing vocabulary for emotions"
+        },
+        "support": "Teachers facilitate friendship-building through carefully designed group activities while honoring each child's social style—whether they're natural leaders or thoughtful observers."
+      },
+      "4": {
+        "title": "Ready to Ask Big Questions",
+        "subtitle": "Social confidence and curiosity established",
+        "description": "The transition year bridges early childhood and structured learning. Children develop the social confidence, attention span, and genuine curiosity that will serve them throughout their academic journey.",
+        "focus": {
+          "1": "Reading readiness and emergent writing",
+          "2": "Mathematical foundations and logical thinking",
+          "3": "Scientific inquiry through observation",
+          "4": "Extended project work"
+        },
+        "obs": {
+          "1": "Sustained focus on preferred activities",
+          "2": "Leadership emerging in group settings",
+          "3": "Self-correction and persistence when challenged",
+          "4": "Excitement about 'big kid' learning"
+        },
+        "support": "Kindergarten teachers work closely with primary educators to ensure smooth transitions, sharing insights about each child's learning style and strengths.",
+        "testimonial": {
+          "quote": "By the end of kindergarten, James was reading to his little sister. But more importantly, he loved learning for learning's sake.",
+          "role": "Parent, Class of 2034"
+        }
+      },
+      "5": {
+        "title": "Mastering the Fundamentals",
+        "subtitle": "Building systematic knowledge foundations",
+        "description": "The early primary years establish rigorous academic foundations through structured, sequential learning. Children develop strong literacy in Russian and English while building mathematical fluency.",
+        "focus": {
+          "1": "Dual-language literacy development",
+          "2": "Systematic mathematics progression",
+          "3": "Russian cultural studies and literature",
+          "4": "Structured study habits and routines"
+        },
+        "obs": {
+          "1": "Clear progression in reading and writing",
+          "2": "Growing confidence with numbers",
+          "3": "Pride in cultural heritage",
+          "4": "Developing self-discipline"
+        },
+        "support": "Our three-tier support system ensures every child masters each concept before moving forward. Regular assessments guide personalized intervention when needed."
+      },
+      "6": {
+        "title": "Deepening Knowledge",
+        "subtitle": "Connecting ideas across disciplines",
+        "description": "Middle primary brings deeper engagement with subject matter. Students develop analytical skills while maintaining the systematic approach that builds lasting understanding.",
+        "focus": {
+          "1": "Advanced Russian language and literature",
+          "2": "Scientific method and experimentation",
+          "3": "Historical and geographical studies",
+          "4": "Problem-solving strategies"
+        },
+        "obs": {
+          "1": "Independent homework completion",
+          "2": "Connections between subjects emerging",
+          "3": "Growing appreciation for Russian culture",
+          "4": "Resilience when facing challenges"
+        },
+        "support": "We celebrate effort alongside achievement, helping students develop growth mindset while maintaining high academic standards.",
+        "testimonial": {
+          "quote": "The Russian Section gave Dmitri both academic excellence and a strong connection to our heritage. He's fluent in both languages and proud of both cultures.",
+          "role": "Parent, Class of 2031"
+        }
+      },
+      "7": {
+        "title": "Preparing for Advanced Study",
+        "subtitle": "Building readiness for high school rigor",
+        "description": "The transition years focus on developing the independent study skills and subject depth needed for high school success. Students take increasing ownership of their learning.",
+        "focus": {
+          "1": "Advanced mathematics preparation",
+          "2": "Extended writing and research projects",
+          "3": "Laboratory science foundations",
+          "4": "Time management and organization"
+        },
+        "obs": {
+          "1": "Self-directed study emerging",
+          "2": "Strong opinions about favorite subjects",
+          "3": "Managing multiple responsibilities",
+          "4": "Readiness for more challenge"
+        },
+        "support": "Sixth-grade advisors work with each student on goal-setting and self-reflection, preparing them for the greater autonomy of high school."
+      },
+      "8": {
+        "title": "Understanding Your Own Learning",
+        "subtitle": "Metacognition and study mastery",
+        "description": "Early high school brings focus on how students learn best. They develop sophisticated study strategies while engaging with increasingly complex subject matter.",
+        "focus": {
+          "1": "Advanced Russian literature analysis",
+          "2": "Higher mathematics foundations",
+          "3": "Scientific reasoning and research",
+          "4": "Critical essay writing"
+        },
+        "obs": {
+          "1": "Awareness of personal learning style",
+          "2": "Strategic approach to challenges",
+          "3": "Engaging with complex ideas",
+          "4": "Beginning to plan for the future"
+        },
+        "support": "Every student has a dedicated advisor who meets weekly, providing both academic guidance and personal support during this transformative period."
+      },
+      "9": {
+        "title": "Contributing Beyond the Classroom",
+        "subtitle": "Service, leadership, and real-world application",
+        "description": "Junior year brings opportunities to apply learning in meaningful contexts. Students engage in community service and leadership while maintaining academic excellence.",
+        "focus": {
+          "1": "Russian State Examination preparation",
+          "2": "Advanced subject specialization",
+          "3": "Community service projects",
+          "4": "Leadership development"
+        },
+        "obs": {
+          "1": "Clear sense of academic strengths",
+          "2": "Growing maturity and responsibility",
+          "3": "Engagement with community",
+          "4": "Planning for university pathways"
+        },
+        "support": "Our university counseling program provides personalized guidance on Russian and international university options, balancing family goals with student interests.",
+        "testimonial": {
+          "quote": "The Russian Section prepared Sofia not just for exams, but for life. She was accepted to both Moscow State and UCL—a testament to the dual preparation.",
+          "role": "Parent, Class of 2027"
+        }
+      },
+      "10": {
+        "title": "Ready for Any Future",
+        "subtitle": "Dual diploma earned, confident in self",
+        "description": "Senior year is the culmination of the Oxbridge journey. Students complete their dual diploma, secure university placements, and graduate as confident, capable young adults.",
+        "focus": {
+          "1": "Russian State Examinations",
+          "2": "IB Diploma examinations",
+          "3": "Capstone projects and presentations",
+          "4": "University transition preparation"
+        },
+        "obs": {
+          "1": "Mature handling of stress and deadlines",
+          "2": "Clear sense of identity and values",
+          "3": "Excitement about independence",
+          "4": "Gratitude for their educational journey"
+        },
+        "support": "We prepare students for university life through practical workshops on everything from time management to mental health, ensuring they thrive beyond our walls."
+      },
+      "11": {
+        "title": "Learning How to Learn",
+        "subtitle": "Developing inquiry habits and discovering strengths",
+        "description": "The IB Primary Years Programme establishes inquiry as a way of thinking. Children learn to ask questions, explore ideas, and take action based on their discoveries.",
+        "focus": {
+          "1": "Inquiry-based learning approaches",
+          "2": "Transdisciplinary themes exploration",
+          "3": "Learner profile development",
+          "4": "Bilingual literacy foundations"
+        },
+        "obs": {
+          "1": "Questions driving learning",
+          "2": "Connections between home and school topics",
+          "3": "Growing international mindedness",
+          "4": "Enthusiasm for investigation"
+        },
+        "support": "Our three-tier support system begins here—universal instruction, targeted interventions, and intensive support ensure every child progresses at their optimal pace."
+      },
+      "12": {
+        "title": "Growing Through Inquiry",
+        "subtitle": "Taking on challenges and developing resilience",
+        "description": "Middle primary deepens inquiry skills. Students tackle complex questions, learn that struggle is part of growth, and develop strategies for overcoming obstacles.",
+        "focus": {
+          "1": "Extended inquiry projects",
+          "2": "Research skills development",
+          "3": "Collaborative investigation",
+          "4": "Reflection and self-assessment"
+        },
+        "obs": {
+          "1": "Persistence with challenging problems",
+          "2": "Taking risks in learning",
+          "3": "Deeper, more meaningful friendships",
+          "4": "Beginning to self-advocate"
+        },
+        "support": "We celebrate the inquiry process alongside discoveries, helping students develop a growth mindset. Regular reflection helps children recognize their own progress.",
+        "testimonial": {
+          "quote": "The IB approach transformed how Emma thinks. She doesn't just learn facts—she asks why, how, and what if. That curiosity will serve her forever.",
+          "role": "Parent, Class of 2032"
+        }
+      },
+      "13": {
+        "title": "Finding Interests",
+        "subtitle": "Passions emerge and self-direction increases",
+        "description": "The PYP Exhibition year brings everything together. Students identify genuine passions, design independent inquiries, and share their learning with the community.",
+        "focus": {
+          "1": "PYP Exhibition project",
+          "2": "Independent research skills",
+          "3": "Presentation and communication",
+          "4": "MYP transition preparation"
+        },
+        "obs": {
+          "1": "Strong opinions about interests",
+          "2": "Self-motivated investigation",
+          "3": "Global awareness growing",
+          "4": "Excitement about MYP"
+        },
+        "support": "The PYP Exhibition is student-led with teacher mentorship, developing the independence needed for the Middle Years Programme."
+      },
+      "14": {
+        "title": "Asking Big Questions",
+        "subtitle": "Identity exploration and expanding worldview",
+        "description": "The MYP opens new intellectual vistas. Students engage with global issues, question assumptions, and develop the critical thinking central to IB education.",
+        "focus": {
+          "1": "IB Middle Years Programme foundations",
+          "2": "Interdisciplinary connections",
+          "3": "Global contexts exploration",
+          "4": "Service learning introduction"
+        },
+        "obs": {
+          "1": "Engaging with current events",
+          "2": "Questioning assumptions",
+          "3": "Developing personal values",
+          "4": "International perspective growing"
+        },
+        "support": "Every student has a dedicated advisor who meets weekly, providing both academic guidance and personal support during this transformative period.",
+        "testimonial": {
+          "quote": "The MYP challenged Alex to think globally. He came home debating ethics and philosophy—it was exhausting and wonderful. He was learning to think.",
+          "role": "Parents, Class of 2028"
+        }
+      },
+      "15": {
+        "title": "Discovering Purpose",
+        "subtitle": "Passions crystallize and meaningful projects emerge",
+        "description": "The Personal Project and transition to Diploma Programme bring focus and purpose. Students identify their Plan A, B, and C while developing skills universities value most.",
+        "focus": {
+          "1": "MYP Personal Project",
+          "2": "DP course selection and preparation",
+          "3": "Extended Essay planning",
+          "4": "CAS project development"
+        },
+        "obs": {
+          "1": "Clear articulation of future goals",
+          "2": "Self-directed passion projects",
+          "3": "Sophisticated time management",
+          "4": "Comfort with complexity"
+        },
+        "support": "Our university counseling program begins in earnest, with personalized guidance on course selection, standardized testing, and application strategy."
+      },
+      "16": {
+        "title": "Ready for Anything",
+        "subtitle": "Dual diploma earned, confident in self",
+        "description": "The IB Diploma year is the culmination of the inquiry journey. Students complete their dual diploma, secure university placements, and graduate as globally-minded young adults.",
+        "focus": {
+          "1": "IB Diploma examinations",
+          "2": "Extended Essay completion",
+          "3": "Theory of Knowledge synthesis",
+          "4": "CAS portfolio reflection"
+        },
+        "obs": {
+          "1": "Mature handling of complexity",
+          "2": "Clear sense of identity and values",
+          "3": "International perspective",
+          "4": "Ready for global opportunities"
+        },
+        "support": "We prepare students for university life worldwide through practical workshops and personalized counseling, ensuring they thrive anywhere their path takes them.",
+        "testimonial": {
+          "quote": "At graduation, I didn't just see my daughter receive a diploma. I saw a confident, curious, compassionate global citizen. That's the IB difference.",
+          "role": "Parent, Class of 2024"
+        }
+      }
+    }
   },
   "growthJourney": {
     "title": "The Growth Journey",
