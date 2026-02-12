@@ -33,3 +33,8 @@ waitForPort = 5000
 [[ports]]
 localPort = 5000
 externalPort = 80
+
+[deployment]
+deploymentTarget = "static"
+build = ["bash", "-c", "cd Oxbridge-main/Oxbridge-main/OIS_website && npm install && npm run build"]
+publicDir = "Oxbridge-main/Oxbridge-main/OIS_website/dist"
